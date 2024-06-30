@@ -1,1 +1,3 @@
-Welcome to the awesome-development-rules wiki!
+# Awesome Development Rules
+Awesome Development Rulesは、ソフトウェア開発のベストプラクティスとガイドラインをまとめた、包括的で実践的なリポジトリです。<br>
+このリポジトリは、開発者、チーム、組織が、より高品質、保守性、スケーラブルなソフトウェアを開発するための指針を提供することを目的としています。<br>
